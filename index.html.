@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101827">
+<title>Переезд Ессентуки</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;padding:24px 16px;
+ background:#101827;color:white;
+ font-family:Arial,sans-serif;
+}
+main{max-width:480px;margin:auto}
+h1{font-size:27px}
+.sub{color:#9ca9bb}
+.card{
+ background:#1d293b;border-radius:18px;
+ padding:20px;margin-top:18px;
+}
+.status{
+ font-size:25px;font-weight:bold;
+ color:#facc15;margin:15px 0;
+}
+.item{
+ padding:14px 0;border-bottom:1px solid #354256;
+}
+.small{font-size:13px;color:#aab6c7}
+button{
+ width:100%;padding:15px;border:0;
+ border-radius:12px;background:#3b82f6;
+ color:white;font-size:16px;margin-top:15px;
+}
+</style>
+</head>
+<body>
+<main>
+<h1>🚦 Переезд Ессентуки</h1>
+<p class="sub">Боргустанское шоссе · 45 км</p>
+
+<div class="card">
+ <div class="small">ТЕКУЩИЙ ПРОГНОЗ</div>
+ <div class="status">⚪ Нет данных</div>
+ <p>Пока не подключён источник движения поездов.</p>
+ <div class="small">Не используйте этот экран как подтверждение открытого переезда.</div>
+</div>
+
+<div class="card">
+ <h3>🚆 Движение поездов</h3>
+ <div class="item">
+  <b>Со стороны Кисловодска</b>
+  <p class="small">Ожидание данных</p>
+ </div>
+ <div class="item">
+  <b>Со стороны Минеральных Вод</b>
+  <p class="small">Ожидание данных</p>
+ </div>
+</div>
+
+<div class="card">
+ <h3>📍 Переезд</h3>
+ <p class="small">Боргустанское шоссе, Ессентуки</p>
+ <button onclick="window.open('https://yandex.ru/maps/','_blank')">
+ Открыть Яндекс Карты
+ </button>
+</div>
+
+<p class="small" style="text-align:center;margin-top:25px">
+Переезд Ессентуки · Версия 0.1
+</p>
+</main>
+</body>
+</html>
